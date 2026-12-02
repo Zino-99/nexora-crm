@@ -11,9 +11,9 @@
 | Layer | Technologies |
 |---|---|
 | Front-end | React · TypeScript · Vite · Tailwind CSS · React Router · i18next (EN/FR) |
-| Back-end | Symfony 7.4 LTS · PHP 8.4 · Doctrine ORM |
-| Database | MySQL 8 |
-| Infrastructure | Docker · GitHub Actions |
+| Back-end *(planned)* | Symfony 7.4 LTS · PHP 8.4 · Doctrine ORM |
+| Database *(planned)* | MySQL 8 |
+| Infrastructure *(planned)* | Docker · GitHub Actions |
 
 ## Project structure
 
@@ -39,4 +39,5 @@ npm run dev
 
 🚧 **Projet en cours** : les fondations du front-end (routage, internationalisation FR/EN, premières pages) sont en place ; l'API Symfony arrive ensuite.
 
-**Stack :** React, TypeScript, Tailwind CSS, i18next, Symfony 7.4 LTS, PHP 8.4, MySQL 8, Docker, GitHub Actions.
+**Stack actuelle :** React, TypeScript, Tailwind CSS, i18next.  
+**Prévu :** Symfony 7.4 LTS, PHP 8.4, MySQL 8, Docker, GitHub Actions.
